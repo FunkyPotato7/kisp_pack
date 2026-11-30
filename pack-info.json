@@ -1,7 +1,17 @@
 {
   "name": "kisp_pack",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "java": {
+    "file": "java/kisp_pack-vystorm.zip",
+    "url": "https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.3.0/java/kisp_pack-vystorm.zip",
+    "sha1": "c61c2924ae6eda679dc9aa53e1e044f7347d93bb",
+    "sha256": "73f6b0ad0ba5ed716db6d75e38630a89ab77a4a9c523b18d7fb6c7b981b91151",
+    "bytes": 14135,
+    "uuid": "4d9351f8-fff7-343a-b426-492fb17ae528",
+    "delivery": "Vystorm only",
+    "files": 23
+  },
+  "javaStandalone": {
     "file": "java/kisp_pack.zip",
     "url": "https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.2.0/java/kisp_pack.zip",
     "format": [
@@ -25,15 +35,14 @@
     ]
   },
   "requirements": {
-    "paperPlugin": "RecordingStudio 0.5.0",
-    "geyserExtension": "KispStudioGeyser 0.1.0",
-    "testedGeyser": "2.12.1-b1308"
+    "paperPlugin": "RecordingStudio 0.6.0",
+    "vystormCore": "0.66.0-Vystorm-Core-26.2",
+    "geyserExtension": "KispStudioGeyser 0.1.0"
   },
   "validation": {
-    "paperUnitTests": 42,
-    "adapterUnitTests": 7,
-    "geometryRoundTripCubes": 32,
-    "discVariants": 22,
-    "inGameBedrock": false
+    "upstreamArchiveReproducedByteForByte": true,
+    "registeredAssets": 11,
+    "conflicts": 0,
+    "inGameVerified": false
   }
 }

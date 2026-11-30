@@ -1,23 +1,25 @@
 # kisp_pack
 
-Спільний ресурспак **Kotyky is Power** для Java і Bedrock. Версія **0.2.0**.
+Ресурспак Kotyky is Power. Java 0.3.0 об’єднує моделі RecordingStudio та незмінені шейдери/шрифти/текстури Vystorm. Bedrock-пак 0.2.0 не змінено.
 
-- [Java ZIP](https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.2.0/java/kisp_pack.zip) — Minecraft Java 26.3, формат 97.1.
-- [Bedrock MCPACK](https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.2.0/bedrock/kisp_pack.mcpack) — видається Geyser при вході.
-- [Мапінги предмета](geyser/kisp_pack.items.json).
+## Java з Vystorm Core
 
-Пак містить модель Студії запису: верх із текстурою боків jukebox, гніздо для пластинки, чорне заглиблення та виступні червону/зелену кнопки. Геометрія однакова для обох видань. Bedrock має окрему 3D-модель у світі, модель у руці та іконку інвентарю.
+Потрібен RecordingStudio 0.6.0 і Vystorm Core 0.66.0-Vystorm-Core-26.2. RecordingStudio реєструє свої моделі через публічний API Vystorm. Один спільний ZIP передає тільки Vystorm, окремих повторних запитів студії немає.
 
-## Автоматична видача
+У server.properties resource-pack та resource-pack-sha1 мають бути порожні; дивись server.properties.example. У plugins/vystorm_core/resource-pack.yml застосувати поля з java/vystorm-resource-pack.yml.example, зберігаючи решту конфіга. Потрібен звичайний рестарт Minecraft. Звір SHA-1 побудованого сервером пака з java/kisp_pack-vystorm.zip.sha1.
 
-Для Java застосувати параметри з [server.properties.example](server.properties.example). Посилання прив'язане до версії; URL і SHA1 при оновленні змінюються разом.
+[Java ZIP](https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.3.0/java/kisp_pack-vystorm.zip)
 
-Для Bedrock файл kisp_pack.mcpack покласти у plugins/Geyser-Spigot/packs, а kisp_pack.items.json — у plugins/Geyser-Spigot/custom_mappings. Наявні сторонні пакети зберегти. Параметри gameplay.enable-custom-content та gameplay.force-resource-packs мають бути true. Geyser сам передає пакет клієнту; окремий HTTP-сервіс на Minecraft-машині не потрібен.
+Адреса незмінна для цієї версії; Minecraft кешує ZIP за SHA-1. При кожному новому підключенні клієнт усе одно має застосувати серверний пак, навіть коли файл уже збережений. Після зміни версії/активів Vystorm потрібно знову побудувати точний ZIP та оновити public-url. Збірку відтворено локально побайтово тим самим будівником Vystorm; фактичне застосування після рестарту перевіряється окремо.
 
-Для появи моделі у світі потрібні RecordingStudio 0.5.0 і Geyser-адаптер KispStudioGeyser 0.1.0 (встановлюється у plugins/Geyser-Spigot/extensions). Сам MCPACK не реалізує трансляцію Java display entities. Після встановлення потрібен повний коректний перезапуск, не /reload.
+## Java без Vystorm
 
-## Сумісність
+Окремий власний пак лишається в java/kisp_pack.zip (попередній тег v0.2.0), для нього використовується стандартний resource-pack у server.properties. Не вмикати одночасно обидві схеми видачі.
 
-Адаптер перевірено проти Geyser 2.12.1-b1308. Пройдено 42 тести основного плагіна, 7 тестів адаптера і перевірку зворотного перетворення всіх 32 кубів та UV. Підтримано 22 типи пластинок. Це локальні перевірки; візуальну перевірку на реальному телефоні ще не виконано.
+## Bedrock
 
-Використовуються лише власні namespace kisp_pack і recordingstudio. Рідні текстури Minecraft посилаються на ресурси клієнта та не включені в пак. Адмінка, паролі, SSH-ключі й серверні дані в цьому репозиторії відсутні. Ліцензія власних моделей і текстур — MIT.
+Існуючі bedrock/kisp_pack.mcpack і geyser/kisp_pack.items.json версії 0.2.0 залишаються без змін. Пак видає Geyser; потрібен KispStudioGeyser 0.1.0. У цій версії новий Bedrock-пак не завантажується. Файли сторонніх паків зберігаються.
+
+## Авторство
+
+Власні моделі/механічні текстури RecordingStudio: MIT, дивись LICENSE. Матеріали Vystorm належать upstream-авторам, GNU LGPL v3: https://github.com/Vystorm/VystormCore. Їхні незмінені файли та повідомлення зберігаються в third-party/vystorm/b93257bd37fc79f164244c3913e753950098bd30 (LICENSE, COPYING, README.md). Вони не підпадають під MIT цього репозиторію. Спільний ZIP містить оригінальні shader/font/texture sources. Серверних конфігів, ключів, журналів та плагінів у репозиторії немає.

@@ -1,0 +1,5 @@
+enabled: true
+send-on-join: true
+required: true
+pack-format: 88
+public-url: https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.3.0/java/kisp_pack-vystorm.zip
