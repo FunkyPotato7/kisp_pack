@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:jukebox": [
+      {
+        "type": "definition",
+        "model": "recordingstudio:station",
+        "bedrock_identifier": "kisp_pack:studio_item",
+        "display_name": "Студія запису",
+        "bedrock_options": {
+          "icon": "kisp_studio",
+          "display_handheld": false,
+          "creative_category": "construction"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "kisp_pack",
+  "version": "0.2.0",
+  "java": {
+    "file": "java/kisp_pack.zip",
+    "url": "https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.2.0/java/kisp_pack.zip",
+    "format": [
+      97,
+      1
+    ],
+    "bytes": 7544,
+    "sha1": "269603334ed3ee62b1983f0e8098a3764bc1c214",
+    "sha256": "81158743978df3e9b087c1c60934241d3011b3b226179b46a5c323cc290d5f1c",
+    "uuid": "2d16b5f3-6c8c-5bce-8742-061a4861972f"
+  },
+  "bedrock": {
+    "file": "bedrock/kisp_pack.mcpack",
+    "bytes": 9467,
+    "sha256": "b7549fbca3b1237a88313e45caf5b368fcfd55630ff0182cb07fd749cb8167c6",
+    "headerUuid": "14cf6aea-f89a-584b-beda-743c81fe4db4",
+    "version": [
+      0,
+      2,
+      0
+    ]
+  },
+  "requirements": {
+    "paperPlugin": "RecordingStudio 0.5.0",
+    "geyserExtension": "KispStudioGeyser 0.1.0",
+    "testedGeyser": "2.12.1-b1308"
+  },
+  "validation": {
+    "paperUnitTests": 42,
+    "adapterUnitTests": 7,
+    "geometryRoundTripCubes": 32,
+    "discVariants": 22,
+    "inGameBedrock": false
+  }
+}
