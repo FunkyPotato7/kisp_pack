@@ -1,5 +1,2 @@
-enabled: true
-send-on-join: true
-required: true
-pack-format: 88
-public-url: https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/v0.3.0/java/kisp_pack-vystorm.zip
+# Replace COMMIT_SHA with the published 0.3.1 commit SHA. Preserve other settings.
+public-url: https://raw.githubusercontent.com/FunkyPotato7/kisp_pack/COMMIT_SHA/java/kisp_pack-vystorm.zip
